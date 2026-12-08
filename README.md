@@ -16,13 +16,29 @@ By day I teach yoga and Brazilian jiu-jitsu. I have a degree in neurobiology. By
 | [**agent-ping**](https://github.com/xyogism/agent-ping) | One command that lets an AI agent ping a human's phone via self-hosted ntfy, plus the written convention for *when* agents should interrupt a human. |
 | [**timespace-units**](https://github.com/xyogism/timespace-units) | Say durations in Bitcoin blocks first, regular units second: "about 36 blocks (6 hours)". Python and JavaScript, with a lookup against your own node's mempool API. |
 | [**sovereign-stack**](https://github.com/xyogism/sovereign-stack) | A sanitized, working reference for a self-hosted VPS stack: Headscale with MagicDNS, Caddy, Authentik SSO, ntfy, BTCPay and filebrowser, with docker-compose and Caddyfile examples. |
+| [**aegis-playbook**](https://github.com/xyogism/aegis-playbook) | The operating manual for The Aegis of Xyogists `∀(Χ)`: lanes, routing, human-in-the-loop approval rules, phone-ping and timekeeping conventions. |
+| [**grok-export-to-markdown**](https://github.com/xyogism/grok-export-to-markdown) | Turn a Grok data export into one markdown file per conversation plus an index, for agent memory and search. |
+| [**solo-mining-stack**](https://github.com/xyogism/solo-mining-stack) | Solo-mine Bitcoin through your own node: bitcoind + ckpool + a miner, LAN-only stratum, with security notes. |
 | [**aegis-status**](https://github.com/xyogism/aegis-status) | A read-only, stdlib-only status dashboard for a node/server (terminal and tailnet web page): CPU, disks, Docker, Bitcoin and Monero nodes, Tailscale, open ports and more. |
+
+## Current projects
+
+- **Sat Market / Timespace**: Bitcoin-denominated personal finance and books. Everything is measured in sats and in block time. The code is private; I'm happy to demo it.
+- **Agent co-signer, 2-of-2 Bitcoin multisig**: one key held by me, one held by an agent, so money can only move when both the human and the agent agree. Design stage only; no keys are published.
+- **The Aegis of Xyogists `∀(Χ)`**: the team of about 25 Grok agents that coordinates my life and business, with me as the human in the loop. Operating manual: [aegis-playbook](https://github.com/xyogism/aegis-playbook).
+
+## Upcoming
+
+- **A new Decretum book.**
+- **An investor portal with live sovereign-stack demos.**
+- **XYOGA**, a yoga studio.
+- **An agent attention / token / energy log**: measuring what the agent team costs and where its attention goes.
 
 ## Selected posts on X
 
 Follow along at [@xyogism](https://x.com/xyogism).
 
-- [The post-quantum Bitcoin experience](https://x.com/xyogism/status/2129424679282610327): a ~5 minute video (Dec 2026).
+- [**Post-quantum Bitcoin (video)**](https://x.com/xyogism/status/2129424679282610327): "the post-quantum Bitcoin experience", a ~5 minute video (Dec 2026).
 - [Do you understand Bitcoin?](https://x.com/xyogism/status/2124621209769758854): a short video on accumulating, "work + knowledge + work = luck".
 - [The CIA application story](https://x.com/xyogism/status/2124444001637925054): a long, absurdist comedic story with a video.
 - [curiosity killed the cat?](https://x.com/xyogism/status/2033273527718007183): an article, a parable connecting proof-of-work, money, and running a node.
