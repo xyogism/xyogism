@@ -30,11 +30,9 @@ Follow along at [@xyogism](https://x.com/xyogism).
 
 ## Writing
 
-I'm the author of **Decretum of Xyogism I** (written 2016) and **Decretum of Xyogism II** (written 2017), the founding texts of Xyogism, published in print. I'm working on a new Decretum.
+I'm the author of **Decretum of Xyogism I** (written 2016) and **Decretum of Xyogism II** (written 2017), the founding texts of Xyogism, previously published in print. **A new Decretum is in progress.**
 
-- [**Read both Decreta (PDF)**](https://github.com/xyogism/decretum-of-xyogism)
-- [Decretum of Xyogism I on Amazon](https://www.amazon.com/Decretum-Xyogism-I-X-S/dp/1980914133)
-- [Decretum of Xyogism II on Amazon](https://www.amazon.com/Decretum-Xyogism-II-X-S/dp/1793120080)
+- [**Read both Decreta (PDF)**](https://github.com/xyogism/decretum-of-xyogism), the canonical place to read them
 
 ## Stack
 
