@@ -30,9 +30,9 @@ By day I teach yoga and Brazilian jiu-jitsu. I have a degree in neurobiology. By
 ## Upcoming
 
 - **A new Decretum book.**
-- **An investor portal with live sovereign-stack demos.**
+- **A value relationship portal with live sovereign-stack demos.**
 - **XYOGA**, a yoga studio.
-- **An agent attention / token / energy log**: measuring what the agent team costs and where its attention goes.
+- **An agent attention and compute log**: measuring what the agent team costs and where its attention goes.
 
 ## Selected posts on X
 
