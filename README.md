@@ -1,13 +1,13 @@
 # xela sioul · `∀(Χ)`
 
-Sovereign, self-hosting Bitcoiner. I run my own Bitcoin and Monero nodes, solo-mine through [ckpool](https://bitbucket.org/ckolivas/ckpool), self-host my network and identity stack (Headscale, Caddy, Authentik, ntfy, BTCPay), and run a team of about 25 AI agents, **The Aegis of Xyogists** (symbol `∀(Χ)`), that coordinate a real life and a real business, with me as the human in the loop.
+Sovereign, self-hosting Bitcoiner. I run my own Bitcoin and Monero nodes, solo-mine through [ckpool](https://bitbucket.org/ckolivas/ckpool), self-host my network and identity stack (Headscale, Caddy, Authentik, ntfy, BTCPay), and run a structured multi-agent system for organizing intelligence, **The Aegis of Xyogists** (symbol `∀(Χ)`), that coordinates a real life and a real business, with me as the human in the loop.
 
 By day I teach yoga and Brazilian jiu-jitsu. I have a degree in neurobiology. By night I build software for people who want to hold their own keys, run their own infrastructure, and keep their own time.
 
 ## What I'm building
 
 - **Sat Market / Timespace**: a Bitcoin-denominated personal finance app. Everything is measured in sats and in block time rather than in dollars and wall-clock hours. In active development; the code is private, and I'm happy to demo it.
-- **An agent team that runs on Grok.** About 25 specialised agents (infrastructure, research, legal prep, content, finance, scheduling) share one box, one set of conventions, and a single phone-ping channel to me for approvals. The conventions that keep that safe and useful are open-sourced below.
+- **An agent team that runs on Grok.** A structured multi-agent system organizes intelligence through specialised agents (infrastructure, research, legal prep, content, finance, scheduling), which share one box, one set of conventions, and a single phone-ping channel to me for approvals. The conventions that keep that safe and useful are open-sourced below.
 
 ## Open source
 
@@ -25,7 +25,7 @@ By day I teach yoga and Brazilian jiu-jitsu. I have a degree in neurobiology. By
 
 - **Sat Market / Timespace**: Bitcoin-denominated personal finance and books. Everything is measured in sats and in block time. The code is private; I'm happy to demo it.
 - **Agent co-signer, 2-of-2 Bitcoin multisig**: one key held by me, one held by an agent, so money can only move when both the human and the agent agree. Design stage only; no keys are published.
-- **The Aegis of Xyogists `∀(Χ)`**: the team of about 25 Grok agents that coordinates my life and business, with me as the human in the loop. Operating manual: [aegis-playbook](https://github.com/xyogism/aegis-playbook).
+- **The Aegis of Xyogists `∀(Χ)`**: the structured multi-agent system on Grok for organizing intelligence, which coordinates my life and business, with me as the human in the loop. Operating manual: [aegis-playbook](https://github.com/xyogism/aegis-playbook).
 
 ## Upcoming
 
